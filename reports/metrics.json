@@ -1,0 +1,12 @@
+{
+  "rows_total": 10000,
+  "train_rows": 8010,
+  "test_rows": 1990,
+  "train_through": "2026-05-06",
+  "test_from": "2026-05-07",
+  "mae_inr": 7414.53,
+  "rmse_inr": 13243.5,
+  "r2": 0.9804,
+  "wape": 0.1004,
+  "data_notice": "Synthetic demonstration data; metrics do not measure real-market performance."
+}
